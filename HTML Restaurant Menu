@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title> 
+			Lychee Canteen
+		</title>
+	</head>
+	<body>
+		<header>
+			<img src = https://media.istockphoto.com/id/1363969527/vector/lychee-vintage-engraved-illustration.jpg?s=612x612&w=0&k=20&c=aOVMJ7MuTPC51SfgyRQhToYOL3xsNqWbmZ6C7OHOjuI= alt = Lychee Illustration width = "45" height = "50" />
+			<h1>Lychee Canteen</h1>
+			<nav>
+				<ul>
+				  <li><a href = "#menu">Menu</a></li>
+				  <li><a href = "#order-form">Order Form</a></li>
+				</ul>
+			</nav>
+		</header>
+		<br/>
+		<main>
+			<section id = "menu">
+				<h2> Menu </h2>
+				<article>
+					<h3>Signature Wings</h3>
+					<img src = https://www.wholesomeyum.com/wp-content/uploads/2022/12/wholesomeyum-Baked-Whole-Chicken-Wings-15.jpg alt = Chicken Wings Powdered with Seasoning width = "350" height = "400"/>
+					<figcaption> Chicken wings powdered with Zaatar seasoning</figcaption>
+					<br>
+					<p>
+						Buffalo sauce spiked with smoked black garlic, house-made dashi buttermilk,
+						finished with Bonito flakes.
+					</p>
+				</article>
+				<br/><hr/><br/>
+				<article>
+					<h3>Soy Butter Pasta</h3>
+					<img src = https://donalskehan.com/wp-content/uploads/soy-butter-pasta.jpeg alt = Spagetti with Soy Butter Sauce width = "350" height = "400"/>
+					<figcaption> Rich Spagetti with freshly grated parmesan cheese </figcaption>
+					<br>
+					<p>
+						Rich and Creamy Spagetti pasta with a soy based carbonara sauce 
+					</p>
+				</article>
+				<br/><hr/><br/>
+				<article>
+					<h3>Lychee Coconut Matcha</h3>
+					<img src = https://i.pinimg.com/originals/6d/13/0c/6d130c933c77fea3a90673dd5a925eba.jpg alt = Matcha with Coconut Foam width = "350" height = "400"/>
+					<figcaption> Fresh matcha with coconut water</figcaption>
+					<br>
+					<p>
+						Imperial grade matcha paired with coconut water & sweetened with lychee syrup
+					</p>
+				</article>
+			</section>
+			<br>
+			<section id = "order-form">
+				<form>
+					<h2> Place Your Order </h2>
+					<h3> Choose the number of items: </h3>
+						<label for = "wings"> 1. Signature Wings </label><input type = "number" min = "0">
+						<br>
+						<label for = "pasta"> 2. Soy Butter Pasta </label><input type = "number" min = "0">
+						<br>
+						<label for = "matcha"> 3. Lychee Coconut Matcha </label><input type = "number" min = "0">
+					<br>
+					<h3>Select the Sides: </h3>
+						<input type = "radio" name = "option">Skin-on Fries<br>
+						<input type = "radio" name = "option">Potato Wedges<br>
+						<input type = "radio" name = "option">Curly Fries<br>
+						<input type = "radio" name = "option">Mashed Potato<br>
+						<input type = "radio" name = "option">Grilled Vegetables<br>
+					<br>
+					<textarea rows = "3" cols = "25" maxlength = "250" placeholder = "Any Additional Instructions"></textarea>
+					<br><br>
+					<input type = "submit" value = "Go to Checkout">
+				</form>	
+			</section>
+		</main>
+		<footer>
+			<p>
+				Made with love by amythos
+			</p>
+		</footer>
+	</body>
+</html>
